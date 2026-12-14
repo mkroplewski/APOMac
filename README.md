@@ -137,6 +137,10 @@ UNIVERSAL=1 MAKE_DMG=1 ./scripts/package-app.sh   # Apple silicon + Intel, plus 
 
 Push a version tag, for example `git tag v0.2.0 && git push origin v0.2.0`. The [release workflow](.github/workflows/release.yml) runs the tests, builds a universal DMG and publishes it with a SHA-256 checksum as a GitHub release. To sign and notarize releases, add the Developer ID secrets listed at the top of that workflow.
 
+## Landing page
+
+GitHub Pages publishes the [APOMac website](https://mkroplewski.github.io/APOMac/) from `/docs` on `main`. Open `docs/index.html` locally to preview changes. No build step is required.
+
 ## Contributing
 
 Bug reports, Equalizer APO configurations that don't behave as on Windows, and pull requests are welcome. Please run `swift test` before opening a pull request, and add a test for engine changes.
