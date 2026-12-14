@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://mkroplewski.github.io/APOMac/"><b>Website</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/mkroplewski/APOMac/releases/latest"><b>Download the latest release</b></a>
 </p>
 
